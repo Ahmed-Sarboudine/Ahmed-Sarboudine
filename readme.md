@@ -1,5 +1,5 @@
 # 💫 About Me:
-> 🎓 Étudiant alternant à ESIEE Paris (Informatique et Applications), je passe mon temps à créer des applications et à manipuler de la data. 💻 Entre mon alternance et mes projets perso, je cherche toujours à transformer des données brutes en quelque chose d'utile. 📊✨
+> 🎓 Étudiant alternant à ESIEE Paris (Informatique et IA), je passe mon temps à créer des applications et à manipuler de la data. 💻 Entre mon alternance et mes projets perso, je cherche toujours à transformer des données brutes en quelque chose d'utile. 📊✨
 
 
 ## 🌐 Socials:
